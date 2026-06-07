@@ -1,16 +1,161 @@
-# React + Vite
+# AXIOM
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Challenge Every Assumption.
 
-Currently, two official plugins are available:
+AXIOM is an AI-powered voice debate platform that enables users to engage in real-time spoken debates with an intelligent AI opponent. The system listens to user arguments, generates context-aware counterarguments using a large language model, responds through natural-sounding voice synthesis, and provides a post-debate analysis report.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Real-time voice debates
+* AI-generated counterarguments
+* Natural voice responses using ElevenLabs
+* Live debate transcript
+* AI interruption handling
+* Debate analytics and scoring
+* Configurable debate durations
+* Multiple debate personas
 
-## Expanding the ESLint configuration
+  * Philosopher
+  * Scientist
+  * Psychologist
+  * Lawyer
+  * Aggressive Debater
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* Framer Motion
+* Tailwind CSS
+
+### AI & NLP
+
+* Groq API
+* Llama 3.3 70B Versatile
+
+### Speech Technologies
+
+* Web Speech API
+* ElevenLabs Text-to-Speech
+
+---
+
+## Architecture
+
+Voice Input
+
+↓
+Speech Recognition
+
+↓
+Context-Aware Prompt Construction
+
+↓
+Llama 3.3 70B (Groq)
+
+↓
+AI Counterargument Generation
+
+↓
+ElevenLabs TTS
+
+↓
+Voice Response
+
+↓
+Debate Analysis & Scoring
+
+---
+
+## Key Capabilities
+
+### Real-Time Debate Engine
+
+Maintains conversational context throughout the debate and generates intelligent counterarguments based on previous discussion history.
+
+### AI Interruption System
+
+Allows users to interrupt the AI mid-response, creating a natural conversational experience.
+
+### Debate Analytics
+
+Generates:
+
+* Debate summary
+* Strongest user argument
+* Weakest user argument
+* Strongest AI counterpoint
+* Debate winner prediction
+* User performance score
+
+### Dynamic AI States
+
+Tracks:
+
+* Listening
+* Thinking
+* Speaking
+* Idle
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Aryanior/axiom-ai.git
+```
+
+Navigate to the project:
+
+```bash
+cd axiom-ai
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file:
+
+```env
+VITE_GROQ_API_KEY=your_groq_api_key
+VITE_ELEVENLABS_API_KEY=your_elevenlabs_api_key
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Future Improvements
+
+* Multi-user debate rooms
+* AI difficulty levels
+* Debate leaderboards
+* Emotion-aware voice responses
+* Real-time fact checking
+* Debate history storage
+* Personalized AI debating styles
+
+---
+
+## Author
+
+Aryan Mathuriya
+
+AI & Data Science Engineering Student
+
+Prestige Engineering College
